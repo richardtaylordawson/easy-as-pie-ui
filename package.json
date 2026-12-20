@@ -43,7 +43,7 @@
     "prop-types": "^15.8.1",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "vite": "^8.1.5"
+    "vite": "^8.4.4"
   },
   "files": [
     "dist/easy-as-pie-ui.cjs",
